@@ -54,7 +54,7 @@ If you have a single monitor, then stack the windows side by side horizontally, 
 
 A bonus tip for **PyCharm**, press **Ctrl+SpaceBar** twice at the beginning of your file and start typing, you'll get suggestions of what might go next, just click Enter to accept them. As you type the text will change colours and also give you errors until you close each block of text.
 
-Do not write the comments, those are the text that is greyed out, # ======== this is a comment, don't type it, you don't need it for the project to work, its only purpose is to give _noobs_ an idea of what's going on.
+Do not write the comments, those are the text that is greyed out, `# ======== this is a comment`, don't type it, you don't need it for the project to work, its only purpose is to give _noobs_ an idea of what's going on.
 
 Please join **robotsu's dan boru-bako** for support, suggestions, to test **robotsu** on a working Discord guild, or just to meet the people who enjoy writing code for him.
 
