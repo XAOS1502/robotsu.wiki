@@ -1,0 +1,2 @@
+## 「Robotsu」
+Follow the adventures of **Robotsu** and interact with his _Devs_ using [this link](https://discord.gg) to Install Discord and, then enter into **Robotsu's dan boru-bako** support server clicking on [this other link](https://discord.gg/xvBkJhk).
