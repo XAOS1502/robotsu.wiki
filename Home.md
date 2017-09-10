@@ -1,4 +1,4 @@
-### Welcome to the robotsu wiki!
+### Welcome to the robotsu wiki! ———>> click on the different pages ———>>
 
 There are 2 main pages for this wiki, in time we might add some more.
 
